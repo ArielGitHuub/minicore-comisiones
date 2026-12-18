@@ -7,7 +7,7 @@ Proyecto de **Ingeniería Web (UDLA)**. Es un mini-core hecho con el patrón **M
 | | |
 | --- | --- |
 | **Video explicativo** | _pendiente: pegar el enlace de YouTube o Loom_ |
-| **Repositorio (código)** | _pendiente: pegar el enlace de este repositorio_ |
+| **Repositorio (código)** | <https://github.com/ArielGitHuub/minicore-comisiones> |
 | **Proyecto desplegado** | _pendiente: pegar la URL del sitio publicado_ |
 
 ## Qué hace
