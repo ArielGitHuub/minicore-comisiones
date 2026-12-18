@@ -13,7 +13,8 @@
 </p>
 
 <p align="center">
-  <a href="https://minicore-comisiones-a31m.onrender.com/"><b>▶ Ver el proyecto en línea</b></a>
+  <a href="https://minicore-comisiones-a31m.onrender.com/"><b>▶ Ver el proyecto en línea</b></a> &nbsp;·&nbsp;
+  <a href="https://youtu.be/Au1j5Lk0KR8"><b>▶ Ver el video explicativo</b></a>
 </p>
 
 ![Pantalla principal del mini-core](docs/captura.png)
@@ -39,7 +40,7 @@
 
 | | |
 | --- | --- |
-| **Video explicativo** | _pendiente: se agrega al terminar la grabación_ |
+| **Video explicativo** | <https://youtu.be/Au1j5Lk0KR8> |
 | **Repositorio** | <https://github.com/ArielGitHuub/minicore-comisiones> |
 | **Proyecto desplegado** | <https://minicore-comisiones-a31m.onrender.com/> |
 
@@ -190,10 +191,6 @@ El repositorio incluye un `Dockerfile` (`php:8.3-apache`). Está publicado en [R
 - SQLite: <https://www.sqlite.org/docs.html>
 - Patrón MVC (MDN): <https://developer.mozilla.org/es/docs/Glossary/MVC>
 - Imagen oficial de PHP en Docker: <https://hub.docker.com/_/php>
-
-**Videos que sirvieron para aprender el MVC**
-
-- _pendiente: pegar los enlaces de los videos_
 
 ---
 
